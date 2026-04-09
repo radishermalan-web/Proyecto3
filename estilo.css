@@ -1,0 +1,271 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.inicio{
+    text-align: center;
+    background: linear-gradient(to left, rgb(255, 153, 0) 10%, rgb(246, 255, 0) 50%, rgb(153, 137, 32) 100%);
+    font-size: 30px;
+    padding: 10px;
+    max-height: fit-content;
+    position: sticky;
+    flex-wrap: wrap;
+    top: 0;
+    z-index: 1;
+}
+.navegacion{
+    padding: 30px;
+    position: sticky;
+    top: 222;
+    background-color: rgba(49, 49, 49, 0.856);
+    text-align: center;
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    z-index: 1;
+
+}
+span:hover{
+    transition: 0.3s ease;
+    color: rgb(77, 255, 0);
+}
+.botonNav>a{
+    text-decoration: none;
+    color: white;
+    
+}
+.botonNav>a:hover{
+    transition: 0.3s ease;
+    color: yellow;
+}
+.botonNav:hover{
+    transition: 0.3s ease;
+    transform: scale(1.05);
+    transition: transform 0.3 ease;
+
+}
+.acercaDe{
+    background-color: rgb(49, 49, 49);
+    color: white;
+    padding: 1px;
+    margin-bottom: 50px;
+    text-align: center;
+    height: 100px;
+}
+.tienda{
+    border-radius: 10px;
+    background-color: rgb(49, 49, 49);
+    width: 100%;
+}
+.producto{
+    margin: 10px;
+    width: 100%;
+}
+h5{
+    color: white;
+    font-size: 30px;
+}
+.descripcion>h5{
+    color: black;
+}
+.descripcion{
+    color: black;
+    font-size: 5px;
+    padding: 30px;
+    width: fit-content;
+    max-height: 200px;
+}
+.contenido>h5{
+    color: black;
+}
+.contenido:hover{
+    transition: 0.5s;
+    background-color: rgba(138, 138, 138, 0.79);
+    cursor: pointer;
+    transform: scale(1.05);
+    
+}
+.contenido{
+    margin: 10px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-radius: 30px;
+    height: 80vh;
+    will-change: transform;
+    transition: 0.2s;
+
+    
+}
+.productos{
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    justify-content: center;
+    display: grid;  
+    flex-wrap: wrap;
+    border-radius: 30px;
+    gap: 1px;
+}
+#Titulo{
+    text-align: center;
+}
+#DescripcionH5{
+    color: black;
+    font-weight: lighter;
+    font-size: 20px;
+    height: max-content;
+}
+#catalogo{
+    color: white;
+    margin: 30px;
+    font-size: 50px;
+}
+.tituloTienda{
+    display: flex;
+    flex-wrap: wrap;
+}
+.tituloTienda>i{
+    font-size: 100px;
+    color: white;
+}
+.testimonios{
+    display: grid;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 30px;
+}
+.testContenido{
+    margin: 30px;
+}
+.nombre{
+    font-size: 30px;
+}
+.test{
+    background-color: rgb(251, 255, 0);
+    border-radius: 30px;
+    
+}
+.testContenido>i{
+    font-size: 60px;
+}
+.testimoniosTitulo{
+    margin: 30px;
+    color: white;
+
+}
+.testimoniosTitulo>h2{
+    font-size: 40px;
+}
+.trabajadores{
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+
+}
+.tituloTarjeta{
+    background-color: rgb(218, 218, 218);
+    margin: 20px;
+    border-radius: 5px;
+    display: flex;
+}
+.tituloTarjeta>i{
+    font-size: 60px;
+}
+.tituloTarjeta>h3{
+    margin: 20px;
+}
+.contenidoTarjeta{ /*Esto controla la tarjeta de trabajadores, y hacia abajo toodoo*/
+    background-color: rgb(218, 218, 218);
+    margin: 20px;
+    border-radius: 10px;
+}
+.contenidoTarjeta>h3{
+    margin: 30px;
+}
+.tarjetaTrabajador{
+    margin-top: 30px;
+    width: 90%;
+    background-color: rgb(255, 255, 255);
+    gap: 30px;
+    border-radius: 30px;
+}
+.trabajadorContactos>img:hover{
+    transition: 0.5s;
+    cursor: pointer;
+    background-color: white;
+    border-radius: 10px;
+    transform: scale(1.3);
+
+}
+.trabajadorContactos>img{
+    transition: 0.3s;
+}
+.trabajadorContactos{
+    background-color: rgb(179, 179, 179);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 30px;
+    transition: 0.2s;
+}
+.entitulador{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+.imagen{
+    font-size: 100px;
+    color: white;
+    
+}
+.tituloTrabajadores{
+    margin-left: 60px;
+    font-size: 40px;
+
+}
+.tituloTrabajadores>i{
+    color: white;
+    font-size: 60px;
+}
+.tituloTrabajadores>h4{
+    color: white;
+
+}
+
+.destacados{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 10px;
+}
+.contenidoDestacado:hover{
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: rgb(99, 99, 99);
+    transform: scale(1.1);
+}
+.contenidoDestacado{
+    width: fit-content;
+    background-color: white;
+    width: 30%;
+    border: 2px;
+    border-color: black;
+    border-radius: 20px;
+    border-style: solid;
+    transition: transform 0.7s ease;
+}
+.contenidoMargin>h5{
+    color: black;
+}
+.contenidoMargin{
+    margin: 30px;
+}
+.descripcionDestacado>h5{
+    color: black;
+}
